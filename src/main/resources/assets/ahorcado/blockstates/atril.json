@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "ahorcado:block/atril"
+  },
+  "facing=east": {
+   "model": "ahorcado:block/atril",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "ahorcado:block/atril",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ahorcado:block/atril",
+   "y": 270
+  }
+ }
+}
